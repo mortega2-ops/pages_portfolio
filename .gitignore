@@ -1,0 +1,9 @@
+_site/
+.sass-cache/
+.bundle/
+vendor/
+.DS_Store
+/node_modules/
+public/
+.secret
+Gemfile.lock

@@ -1,0 +1,10 @@
+title: "Mark Ortega — Portfolio"
+email: "maortega3@outlook..com"
+description: "Portfolio site — projects, contact and about."
+baseurl: "" # leave empty unless hosted in a subpath
+url: "https://mortega2-ops.github.io"
+markdown: kramdown
+plugins:
+- jekyll-seo-tag
+- jekyll-sitemap
+permalink: /:title/
